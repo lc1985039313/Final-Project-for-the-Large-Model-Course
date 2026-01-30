@@ -5,7 +5,7 @@ import re
 
 # ==================== 配置部分（需要你修改）====================
 # 在这里填入你的DeepSeek API Key
-DEEPSEEK_API_KEY = "sk-4d3ba9dc028a40aba86d352f2dc8904d"  # ← 替换成你的API Key
+DEEPSEEK_API_KEY = ""  # ← 替换成你的API Key
 
 # 知识库文件路径
 KNOWLEDGE_FILE = "knowledge_base.txt"
